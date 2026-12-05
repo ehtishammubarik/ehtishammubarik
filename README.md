@@ -12,6 +12,7 @@ I build the platforms other engineers ship on: multi-tenant Kubernetes control p
 
 ### What I work on
 
+- **AI factory and GPU cloud infrastructure** - at BetaCodes I architect provisioning for GPU clouds: bare-metal servers through BMCs (Metal3, Ironic, MAAS, Redfish), EVPN-VXLAN and InfiniBand tenant isolation, and benchmark-verified GPU clusters (T4 to H200) on AWS and Nebius that run Kubernetes or Slurm (Slinky) jobs.
 - **Kubernetes platforms** - multi-tenant control planes (Kamaji), GPU orchestration, MetalLB / K3s / Rancher, and bare-metal and air-gapped deployments for data-sovereign environments.
 - **AI / MLOps infrastructure** - AWS Bedrock, Ray distributed training and inference, Kubeflow / MLflow / Airflow, model serving, and cost-aware routing.
 - **LLM systems for operations** - an SRE harness that ingests alerts, correlates them against logs and metrics, summarizes the incident, and gates remediation behind approval, with token budgets on every run. Built on LangGraph and the Anthropic Claude Agent SDK.
